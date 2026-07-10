@@ -1,0 +1,11 @@
+fastapi==0.136.1
+uvicorn==0.47.0
+pydantic==2.13.4
+sqlmodel==0.0.38
+SQLAlchemy==2.0.49
+psycopg2-binary==2.9.12
+redis==7.4.0
+structlog==25.5.0
+prometheus_client==0.25.0
+slowapi==0.1.9
+locust==2.44.0
